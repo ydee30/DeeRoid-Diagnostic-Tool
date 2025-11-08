@@ -1,0 +1,188 @@
+[
+  {
+    "timestamp": "2025-09-11 09:33:11",
+    "result": {
+      "name": "MEMORY_MANAGEMENT",
+      "description": "This error indicates that a severe memory management error occurred. The system detected corruption in the memory management structures or processes.",
+      "category": "bsod",
+      "causes": [
+        "Faulty RAM modules or memory corruption",
+        "Incompatible or faulty device drivers",
+        "Hardware issues with memory controller",
+        "Overclocking instability",
+        "Corrupt system files or registry",
+        "Malware or virus infection",
+        "Power supply issues causing memory instability"
+      ],
+      "fixes": [
+        "Run Windows Memory Diagnostic (mdsched.exe) to test RAM",
+        "Run MemTest86+ for comprehensive memory testing",
+        "Update all device drivers, especially graphics and chipset",
+        "Run System File Checker: sfc /scannow",
+        "Check for Windows updates",
+        "Disable overclocking and return to default settings",
+        "Reseat RAM modules and clean contacts",
+        "Test with one RAM stick at a time to isolate faulty module",
+        "Run full antivirus scan",
+        "Check power supply stability and connections"
+      ],
+      "severity": "high",
+      "frequency": "common",
+      "code": "0X0000001A",
+      "confidence": "high",
+      "source": "database",
+      "ai_enhanced": true,
+      "ai_analysis": "## \ud83d\udd0d Error Analysis\n- **What this error means in simple terms:** The error code 0X0000001A, also known as MEMORY_MANAGEMENT, indicates a serious issue with memory management on your system. This could be due to memory corruption, faulty RAM modules, incompatible device drivers, hardware problems, overclocking instability, system file corruption, malware infection, or power supply issues.\n  \n- **Why it typically occurs:** The error occurs when the system detects corruption in memory management structures or processes. This corruption can stem from various sources like faulty hardware, software issues, or even external factors like malware.\n\n- **How serious it is:** This error is considered high severity as it can lead to system instability, crashes, and data loss if not addressed promptly.\n\n## \ud83d\udca1 Step-by-Step Solutions\n1. **Run Windows Memory Diagnostic Tool:**\n   - Press `Win + R`, type `mdsched.exe`, and hit Enter.\n   - Choose to restart and check for memory problems.\n  \n2. **Update Device Drivers:**\n   - Go to Device Manager (Win + X, then M).\n   - Right-click on devices (especially graphics and chipset), select \"Update driver.\"\n  \n3. **Run System File Checker (sfc /scannow):**\n   - Open Command Prompt as admin.\n   - Type `sfc /scannow` and press Enter to scan and repair system files.\n  \n4. **Check for Windows Updates:**\n   - Go to Settings > Update & Security > Windows Update.\n   - Check for and install any pending updates.\n  \n5. **Reseat RAM Modules:**\n   - Power off your PC, open the case, and reinsert RAM sticks firmly.\n   - Clean the contacts gently if needed.\n\n## \u26a0\ufe0f Important Warnings\n- **Risks or precautions:** \n  - Avoid ignoring this error, as it can lead to system crashes and data loss.\n  - Be cautious when handling hardware components to prevent damage.\n  \n- **What NOT to do:**\n  - Avoid overclocking your system while troubleshooting.\n  - Do not ignore driver updates, as outdated drivers can contribute to this error.\n\n## \ud83d\ude80 Prevention Tips\n- **Preventing this error in the future:**\n  - Regularly update device drivers and Windows.\n  - Run antivirus scans periodically to prevent malware.\n  - Avoid overclocking if stability becomes an issue.\n  - Keep your system clean from dust to maintain optimal hardware performance.",
+      "ai_timestamp": "2025-09-11T09:33:11.258814",
+      "conversational": true
+    }
+  },
+  {
+    "timestamp": "2025-09-11 09:34:09",
+    "result": {
+      "name": "INACCESSIBLE_BOOT_DEVICE",
+      "description": "The system cannot access the boot device during startup, preventing the OS from loading.",
+      "category": "bsod",
+      "causes": [
+        "Boot device failure",
+        "Corrupt boot configuration",
+        "Disk controller driver issues",
+        "File system corruption",
+        "Virus infection affecting boot sector",
+        "BIOS disk configuration changes",
+        "Storage hardware failure"
+      ],
+      "fixes": [
+        "Check BIOS boot order settings",
+        "Verify disk connections and cables",
+        "Run Startup Repair from installation media",
+        "Rebuild BCD (Boot Configuration Data)",
+        "Update disk controller drivers",
+        "Check for disk errors with chkdsk",
+        "Restore master boot record (MBR)",
+        "Test with different storage controller mode (AHCI/IDE/RAID)",
+        "Perform system restore",
+        "Replace failing boot device if necessary"
+      ],
+      "severity": "critical",
+      "frequency": "moderate",
+      "code": "0X0000007B",
+      "confidence": "high",
+      "source": "database",
+      "ai_enhanced": true,
+      "ai_analysis": "## \ud83d\udd0d Error Analysis\n- **What this error means in simple terms:** The error code 0x0000007B, known as INACCESSIBLE_BOOT_DEVICE, indicates that the computer cannot access the boot device required to start the operating system.\n- **Why it typically occurs:** This error commonly occurs due to issues such as boot device failure, corrupt boot configuration, disk controller driver problems, file system corruption, virus infections affecting the boot sector, BIOS disk configuration changes, or storage hardware failure.\n- **How serious it is:** This error is critical as it prevents the operating system from loading, making the computer unusable until resolved.\n\n## \ud83d\udca1 Step-by-Step Solutions\n1. **Check BIOS Boot Order Settings:**\n   - Restart the computer and enter the BIOS setup (usually by pressing a key like F2, F12, Del during startup).\n   - Ensure the correct boot device (usually the hard drive) is set as the first boot option.\n   - Save changes and exit BIOS.\n\n2. **Verify Disk Connections and Cables:**\n   - Power off the computer and unplug it.\n   - Open the computer case and ensure all cables connecting the hard drive are securely plugged in.\n   - Reconnect any loose cables and restart the computer.\n\n3. **Run Startup Repair from Installation Media:**\n   - Insert the Windows installation disc or create a bootable USB drive.\n   - Boot from the installation media and choose \"Repair your computer.\"\n   - Select \"Startup Repair\" and follow the on-screen instructions to fix boot issues.\n\n4. **Rebuild BCD (Boot Configuration Data):**\n   - Boot from the Windows installation media.\n   - Enter Command Prompt from the recovery options.\n   - Type the commands: `bootrec /scanos`, `bootrec /rebuildbcd`, `bootrec /fixmbr`, `bootrec /fixboot`.\n\n5. **Update Disk Controller Drivers:**\n   - Access Device Manager (Win + X, then M).\n   - Expand the \"Disk drives\" category, right-click on the disk controller, and select \"Update driver.\"\n   - Choose to search automatically for updated driver software.\n\n## \u26a0\ufe0f Important Warnings\n- **Risks or Precautions:** Be cautious when making changes in BIOS settings; incorrect changes can cause further issues.\n- **What NOT to do:** Avoid force shut down during boot, don't randomly change BIOS settings without knowing the implications.\n\n## \ud83d\ude80 Prevention Tips\n- Regularly backup important data to prevent data loss in case of disk failures.\n- Install reputable anti-virus software and perform regular scans to prevent virus-related boot issues.\n- Keep system drivers and Windows updates up to date to avoid compatibility problems.",
+      "ai_timestamp": "2025-09-11T09:34:09.523075",
+      "conversational": true
+    }
+  },
+  {
+    "timestamp": "2025-09-11 09:39:46",
+    "result": {
+      "name": "UNKNOWN_ERROR",
+      "description": "- **What this error means in simple terms:** Error code 0XC0000142 indicates an application failed to initialize properly.",
+      "category": "bsod",
+      "causes": [
+        "**How serious it is:** While it can be frustrating, it's not usually a critical system issue but can impact the functionality of specific applications."
+      ],
+      "fixes": [
+        "**Explanation:** Sometimes a simple restart can resolve the issue by resetting system resources.",
+        "**Explanation:** Running the application with administrative privileges can sometimes bypass the error.",
+        "**Explanation:** Ensure the application is compatible with your version of Windows.",
+        "**Restart Your Computer:**",
+        "Save any work and close all applications.",
+        "Restart your computer and check if the error persists.",
+        "**Run the Application as an Administrator:**",
+        "Right-click on the application's shortcut or executable.",
+        "Choose \"Run as administrator\" and see if the error is resolved.",
+        "**Check for Compatibility Issues:**"
+      ],
+      "severity": "critical",
+      "frequency": "unknown",
+      "ai_generated": true,
+      "ai_generated_date": "2025-09-11T09:39:46.113648",
+      "source": "ai_generated",
+      "code": "0XC0000142",
+      "confidence": "medium",
+      "ai_enhanced": true,
+      "ai_analysis": "### \ud83d\udd0d Error Analysis:\n- **What this error means in simple terms:** Error code 0XC0000142 indicates an application failed to initialize properly.\n- **Why it typically occurs:** This error usually occurs when an application doesn't start correctly due to issues with its dependencies or compatibility.\n- **How serious it is:** While it can be frustrating, it's not usually a critical system issue but can impact the functionality of specific applications.\n\n### \ud83d\udca1 Step-by-Step Solutions:\n1. **Restart Your Computer:**\n   - **Explanation:** Sometimes a simple restart can resolve the issue by resetting system resources.\n   - **Steps:**\n     1. Save any work and close all applications.\n     2. Restart your computer and check if the error persists.\n\n2. **Run the Application as an Administrator:**\n   - **Explanation:** Running the application with administrative privileges can sometimes bypass the error.\n   - **Steps:**\n     1. Right-click on the application's shortcut or executable.\n     2. Choose \"Run as administrator\" and see if the error is resolved.\n\n3. **Check for Compatibility Issues:**\n   - **Explanation:** Ensure the application is compatible with your version of Windows.\n   - **Steps:**\n     1. Right-click on the application's shortcut or executable.\n     2. Go to \"Properties\" > \"Compatibility\" tab.\n     3. Check \"Run this program in compatibility mode for\" and select a compatible version of Windows.\n     4. Apply the changes and try running the application.\n\n### \u26a0\ufe0f Important Warnings:\n- **Risks or precautions to be aware of:** \n  - Avoid downloading and running unknown applications that trigger this error as they could be malicious.\n- **What NOT to do:** \n  - Avoid force-closing the application repeatedly as it might worsen the issue.\n\n### \ud83d\ude80 Prevention Tips:\n- **How to prevent this error in the future:**\n  - Keep your system and applications updated to ensure compatibility.\n  - Regularly scan your system for malware to prevent malicious software from causing such errors.\n\nFeel free to try these steps and let me know how it goes or if you need further assistance!",
+      "ai_timestamp": "2025-09-11T09:39:46.113648",
+      "newly_added": true
+    }
+  },
+  {
+    "timestamp": "2025-09-19 18:27:13",
+    "result": {
+      "name": "SYSTEM_SERVICE_EXCEPTION",
+      "description": "A system service caused an exception that the error handler did not catch. This usually indicates a driver or system service problem.",
+      "category": "bsod",
+      "causes": [
+        "Faulty or incompatible device drivers",
+        "Corrupt system files",
+        "Hardware compatibility issues",
+        "Recent driver or software installation",
+        "Memory corruption",
+        "Antivirus software conflicts",
+        "Windows system file corruption"
+      ],
+      "fixes": [
+        "Boot into Safe Mode and uninstall recently installed drivers",
+        "Update all device drivers from manufacturer websites",
+        "Run System File Checker: sfc /scannow",
+        "Run DISM tool: DISM /Online /Cleanup-Image /RestoreHealth",
+        "Perform System Restore to before the problem started",
+        "Check Windows Event Viewer for specific driver errors",
+        "Temporarily disable antivirus software",
+        "Run Windows Memory Diagnostic",
+        "Perform clean boot to identify conflicting software",
+        "Reset Windows if other methods fail"
+      ],
+      "severity": "high",
+      "frequency": "very_common",
+      "code": "0X0000003B",
+      "confidence": "high",
+      "source": "database",
+      "ai_enhanced": true,
+      "ai_analysis": "Sure, I'm here to help analyze and solve the error code 0X0000003B (SYSTEM_SERVICE_EXCEPTION) for you!\n\n## \ud83d\udd0d Error Analysis\n- **What this error means in simple terms:** This error indicates that a system service caused an exception that the error handler did not catch, often due to driver or system service issues.\n  \n- **Why it typically occurs:** \n  - Faulty or incompatible device drivers\n  - Corrupt system files\n  - Hardware compatibility issues\n  - Recent driver or software installation\n  - Memory corruption\n  - Antivirus software conflicts\n  - Windows system file corruption\n\n- **How serious it is:** This error is considered high severity as it can lead to system instability, crashes, and data loss if not addressed promptly.\n\n## \ud83d\udca1 Step-by-Step Solutions\nHere are some solutions to troubleshoot and fix this error, listed in order of likelihood to work:\n\n1. **Boot into Safe Mode and uninstall recently installed drivers:**\n   - Restart your computer and press F8 during boot to access Safe Mode.\n   - Go to Device Manager (Win + X, then M) and uninstall any recently installed drivers.\n  \n2. **Update all device drivers from manufacturer websites:**\n   - Visit the official websites of your hardware components and download the latest drivers.\n   - Install them one by one and restart your computer.\n\n3. **Run System File Checker (sfc /scannow):**\n   - Open Command Prompt as administrator (Win + X, then A).\n   - Type `sfc /scannow` and let Windows scan and repair corrupted system files.\n\n4. **Run DISM tool (DISM /Online /Cleanup-Image /RestoreHealth):**\n   - Open Command Prompt as administrator.\n   - Run `DISM /Online /Cleanup-Image /RestoreHealth` to repair Windows system image.\n\n5. **Perform System Restore to before the problem started:**\n   - Use System Restore to revert your system to a point where the error didn't occur.\n\n## \u26a0\ufe0f Important Warnings\n- **Risks or precautions:** \n  - Be cautious when uninstalling drivers; make sure you're removing the correct ones.\n  - Running commands like DISM incorrectly can cause more harm; follow instructions precisely.\n  \n- **What NOT to do:** \n  - Avoid downloading drivers from unofficial sources.\n  - Do not ignore this error, as it can worsen over time.\n\n## \ud83d\ude80 Prevention Tips\nTo prevent this error in the future:\n- Regularly update device drivers to avoid compatibility issues.\n- Use reputable antivirus software to prevent conflicts.\n- Be cautious with driver installations and software updates.\n\nFeel free to try these solutions, and let me know if you need further assistance or clarification on any step!",
+      "ai_timestamp": "2025-09-19T18:27:13.741587",
+      "conversational": true
+    }
+  },
+  {
+    "timestamp": "2025-09-19 18:29:37",
+    "result": {
+      "name": "SYSTEM_SERVICE_EXCEPTION",
+      "description": "A system service caused an exception that the error handler did not catch. This usually indicates a driver or system service problem.",
+      "category": "bsod",
+      "causes": [
+        "Faulty or incompatible device drivers",
+        "Corrupt system files",
+        "Hardware compatibility issues",
+        "Recent driver or software installation",
+        "Memory corruption",
+        "Antivirus software conflicts",
+        "Windows system file corruption"
+      ],
+      "fixes": [
+        "Boot into Safe Mode and uninstall recently installed drivers",
+        "Update all device drivers from manufacturer websites",
+        "Run System File Checker: sfc /scannow",
+        "Run DISM tool: DISM /Online /Cleanup-Image /RestoreHealth",
+        "Perform System Restore to before the problem started",
+        "Check Windows Event Viewer for specific driver errors",
+        "Temporarily disable antivirus software",
+        "Run Windows Memory Diagnostic",
+        "Perform clean boot to identify conflicting software",
+        "Reset Windows if other methods fail"
+      ],
+      "severity": "high",
+      "frequency": "very_common",
+      "code": "0X0000003B",
+      "confidence": "high",
+      "source": "database",
+      "ai_enhanced": true,
+      "ai_analysis": "Certainly! Let's break down the error code 0X0000003B (SYSTEM_SERVICE_EXCEPTION) and provide a comprehensive analysis and solutions:\n\n## \ud83d\udd0d Error Analysis\n- **Simple Terms**: This error occurs when a system service encounters an exception that the error handler cannot resolve. It often points to issues with drivers or system services.\n- **Typical Causes**: \n  - Faulty or incompatible device drivers\n  - Corrupt system files\n  - Hardware compatibility problems\n  - Recent driver or software installations\n  - Memory corruption\n  - Antivirus software conflicts\n  - Windows system file corruption\n- **Severity**: High; it can lead to system instability, crashes, and data loss.\n\n## \ud83d\udca1 Step-by-Step Solutions\n1. **Boot into Safe Mode and Uninstall Recent Drivers**:\n   - Restart your computer and press F8 before Windows loads to enter Safe Mode.\n   - Go to Device Manager, locate recently installed drivers, right-click, and select uninstall.\n2. **Update Device Drivers**:\n   - Visit the manufacturer's website for each device, download the latest drivers, and install them.\n3. **Run System File Checker (sfc /scannow)**:\n   - Open Command Prompt as an administrator and type `sfc /scannow` to scan and repair corrupt system files.\n4. **Run DISM Tool**:\n   - Open Command Prompt as an administrator and type `DISM /Online /Cleanup-Image /RestoreHealth` to repair Windows image.\n5. **Perform System Restore**:\n   - Roll back Windows to a point before the error occurred using System Restore.\n\n## \u26a0\ufe0f Important Warnings\n- **Risks/Precautions**:\n   - Avoid downloading drivers from unreliable sources.\n   - Be cautious when uninstalling drivers to prevent system instability.\n- **What NOT to do**:\n   - Avoid ignoring this error as it can lead to further system issues.\n   - Don't disable system services without understanding their impact.\n\n## \ud83d\ude80 Prevention Tips\n- **Preventive Measures**:\n   - Regularly update device drivers from official sources.\n   - Use reputable antivirus software to avoid conflicts.\n   - Perform regular system maintenance, including disk cleanup and checking for system file integrity.\n\nIf you need further assistance or clarification on any step, feel free to ask!",
+      "ai_timestamp": "2025-09-19T18:29:37.515471",
+      "conversational": true
+    }
+  }
+]

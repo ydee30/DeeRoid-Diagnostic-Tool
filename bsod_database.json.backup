@@ -1,0 +1,550 @@
+{
+  "0X0000001A": {
+    "name": "MEMORY_MANAGEMENT",
+    "description": "This error indicates that a severe memory management error occurred. The system detected corruption in the memory management structures or processes.",
+    "category": "memory",
+    "causes": [
+      "Faulty RAM modules or memory corruption",
+      "Incompatible or faulty device drivers",
+      "Hardware issues with memory controller",
+      "Overclocking instability",
+      "Corrupt system files or registry",
+      "Malware or virus infection",
+      "Power supply issues causing memory instability"
+    ],
+    "fixes": [
+      "Run Windows Memory Diagnostic (mdsched.exe) to test RAM",
+      "Run MemTest86+ for comprehensive memory testing",
+      "Update all device drivers, especially graphics and chipset",
+      "Run System File Checker: sfc /scannow",
+      "Check for Windows updates",
+      "Disable overclocking and return to default settings",
+      "Reseat RAM modules and clean contacts",
+      "Test with one RAM stick at a time to isolate faulty module",
+      "Run full antivirus scan",
+      "Check power supply stability and connections"
+    ],
+    "severity": "high",
+    "frequency": "common"
+  },
+  "0X0000003B": {
+    "name": "SYSTEM_SERVICE_EXCEPTION",
+    "description": "A system service caused an exception that the error handler did not catch. This usually indicates a driver or system service problem.",
+    "category": "system",
+    "causes": [
+      "Faulty or incompatible device drivers",
+      "Corrupt system files",
+      "Hardware compatibility issues",
+      "Recent driver or software installation",
+      "Memory corruption",
+      "Antivirus software conflicts",
+      "Windows system file corruption"
+    ],
+    "fixes": [
+      "Boot into Safe Mode and uninstall recently installed drivers",
+      "Update all device drivers from manufacturer websites",
+      "Run System File Checker: sfc /scannow",
+      "Run DISM tool: DISM /Online /Cleanup-Image /RestoreHealth",
+      "Perform System Restore to before the problem started",
+      "Check Windows Event Viewer for specific driver errors",
+      "Temporarily disable antivirus software",
+      "Run Windows Memory Diagnostic",
+      "Perform clean boot to identify conflicting software",
+      "Reset Windows if other methods fail"
+    ],
+    "severity": "high",
+    "frequency": "very_common"
+  },
+  "0X0000007E": {
+    "name": "SYSTEM_THREAD_EXCEPTION_NOT_HANDLED",
+    "description": "A system thread generated an exception that the error handler did not catch. This is typically caused by a faulty driver or hardware issue.",
+    "category": "driver",
+    "causes": [
+      "Faulty or incompatible device drivers",
+      "Hardware malfunction or compatibility issues",
+      "Corrupt system files",
+      "Memory problems",
+      "Recent hardware or software changes",
+      "Overclocking instability",
+      "Power supply issues"
+    ],
+    "fixes": [
+      "Update all device drivers, especially graphics and network",
+      "Boot into Safe Mode and uninstall problematic drivers",
+      "Run Driver Verifier to identify faulty drivers",
+      "Check Windows Event Viewer for specific error details",
+      "Run System File Checker: sfc /scannow",
+      "Test system memory with Windows Memory Diagnostic",
+      "Disable overclocking and return to default settings",
+      "Check hardware connections and reseat components",
+      "Perform System Restore to a working state",
+      "Run hardware diagnostics from manufacturer"
+    ],
+    "severity": "high",
+    "frequency": "common"
+  },
+  "0X00000050": {
+    "name": "PAGE_FAULT_IN_NONPAGED_AREA",
+    "description": "The system attempted to access invalid memory at a process IRQL that was too high. This usually indicates faulty hardware or drivers.",
+    "category": "memory",
+    "causes": [
+      "Faulty RAM or memory corruption",
+      "Incompatible or corrupt device drivers",
+      "Hardware malfunction",
+      "Antivirus software conflicts",
+      "System file corruption",
+      "Hard drive errors or bad sectors",
+      "Overclocking instability"
+    ],
+    "fixes": [
+      "Run comprehensive memory test with MemTest86+",
+      "Update all device drivers from official sources",
+      "Run Check Disk utility: chkdsk /f /r",
+      "Boot into Safe Mode and disable recently installed software",
+      "Run System File Checker: sfc /scannow",
+      "Temporarily disable antivirus software",
+      "Check hard drive health with manufacturer tools",
+      "Reseat RAM modules and clean contacts",
+      "Test with minimal hardware configuration",
+      "Replace faulty RAM if memory tests fail"
+    ],
+    "severity": "high",
+    "frequency": "common"
+  },
+  "0X0000000A": {
+    "name": "IRQL_NOT_LESS_OR_EQUAL",
+    "description": "A kernel-mode process or driver attempted to access a memory location without permission, or at an invalid IRQL level.",
+    "category": "driver",
+    "causes": [
+      "Faulty or incompatible device drivers",
+      "Hardware malfunction or incompatibility",
+      "Memory corruption or faulty RAM",
+      "Antivirus software conflicts",
+      "System file corruption",
+      "Recent driver or hardware installation",
+      "Overclocking instability"
+    ],
+    "fixes": [
+      "Update all device drivers, especially network and graphics",
+      "Boot into Safe Mode and uninstall recent drivers",
+      "Run Driver Verifier to identify problematic drivers",
+      "Test system memory with Windows Memory Diagnostic",
+      "Disable or uninstall recently installed software",
+      "Run System File Checker: sfc /scannow",
+      "Check Windows Event Viewer for driver errors",
+      "Disable overclocking and return to stock settings",
+      "Temporarily disable antivirus software",
+      "Perform clean installation of problematic drivers"
+    ],
+    "severity": "high",
+    "frequency": "very_common"
+  },
+  "0X00000124": {
+    "name": "WHEA_UNCORRECTABLE_ERROR",
+    "description": "A fatal hardware error has occurred. This error is reported by the Windows Hardware Error Architecture (WHEA) and indicates serious hardware problems.",
+    "category": "hardware",
+    "causes": [
+      "CPU overheating or malfunction",
+      "Faulty RAM modules",
+      "Power supply instability or failure",
+      "Motherboard hardware failure",
+      "Graphics card malfunction",
+      "Overclocking instability",
+      "Hard drive or SSD failure"
+    ],
+    "fixes": [
+      "Check CPU and system temperatures immediately",
+      "Test RAM with comprehensive memory diagnostic",
+      "Disable all overclocking and return to default settings",
+      "Check power supply voltages and stability",
+      "Reseat all hardware components",
+      "Update BIOS/UEFI firmware",
+      "Test with minimal hardware configuration",
+      "Run manufacturer hardware diagnostics",
+      "Check Windows Event Viewer for hardware error details",
+      "Consider professional hardware diagnosis if problem persists"
+    ],
+    "severity": "critical",
+    "frequency": "moderate"
+  },
+  "0X0000002E": {
+    "name": "DATA_BUS_ERROR",
+    "description": "A parity error in system memory has been detected, typically caused by hardware failure or memory corruption.",
+    "category": "memory",
+    "causes": [
+      "Faulty RAM modules or memory slots",
+      "Motherboard issues (especially memory controller)",
+      "CPU cache corruption",
+      "Overclocking instability",
+      "Power supply issues affecting memory stability",
+      "Hardware conflicts",
+      "Driver accessing invalid memory address"
+    ],
+    "fixes": [
+      "Run Windows Memory Diagnostic tool",
+      "Test RAM with MemTest86+ for several passes",
+      "Reseat RAM modules and clean contacts",
+      "Test with minimum RAM configuration",
+      "Disable CPU cache in BIOS if possible",
+      "Update BIOS/UEFI firmware",
+      "Check for motherboard hardware issues",
+      "Replace faulty RAM modules",
+      "Disable overclocking settings",
+      "Check power supply connections and stability"
+    ],
+    "severity": "high",
+    "frequency": "moderate"
+  },
+  "0X0000004E": {
+    "name": "PFN_LIST_CORRUPT",
+    "description": "The Page Frame Number (PFN) list is corrupted, indicating serious memory management issues.",
+    "category": "memory",
+    "causes": [
+      "Faulty RAM modules",
+      "Driver writing to invalid memory locations",
+      "Disk errors causing virtual memory corruption",
+      "Antivirus software conflicts",
+      "System file corruption",
+      "Hardware incompatibility",
+      "Memory controller issues"
+    ],
+    "fixes": [
+      "Run memory diagnostics (Windows Memory Diagnostic or MemTest86)",
+      "Update all device drivers",
+      "Run chkdsk /f /r to check for disk errors",
+      "Run sfc /scannow to check system files",
+      "Disable or update antivirus software",
+      "Check for Windows updates",
+      "Test with clean boot configuration",
+      "Reseat RAM modules",
+      "Update BIOS/UEFI firmware",
+      "Consider hardware replacement if errors persist"
+    ],
+    "severity": "high",
+    "frequency": "moderate"
+  },
+  "0X000000EA": {
+    "name": "THREAD_STUCK_IN_DEVICE_DRIVER",
+    "description": "A device driver problem has caused the system to pause indefinitely, typically related to graphics drivers.",
+    "category": "driver",
+    "causes": [
+      "Faulty or outdated graphics drivers",
+      "Hardware acceleration issues",
+      "Graphics card overheating",
+      "Insufficient power to graphics card",
+      "Multiple monitor configuration problems",
+      "Driver conflicts",
+      "Graphics hardware failure"
+    ],
+    "fixes": [
+      "Update graphics drivers to latest version",
+      "Roll back recent graphics driver updates",
+      "Reduce graphics hardware acceleration",
+      "Check GPU temperatures and cooling",
+      "Test with single monitor configuration",
+      "Disable GPU overclocking",
+      "Check power supply connections to GPU",
+      "Run in Safe Mode to isolate driver issues",
+      "Try different graphics card if available",
+      "Adjust display settings to lower resolution/refresh rate"
+    ],
+    "severity": "moderate",
+    "frequency": "common"
+  },
+  "0X000000CE": {
+    "name": "DRIVER_UNLOADED_WITHOUT_CANCELLING_PENDING_OPERATIONS",
+    "description": "A driver failed to cancel pending operations before unloading, causing system instability.",
+    "category": "driver",
+    "causes": [
+      "Buggy or incompatible device drivers",
+      "Driver installation/removal sequence issues",
+      "Driver conflicts",
+      "System shutdown while drivers were active",
+      "Driver memory management errors",
+      "Security software interfering with drivers",
+      "Recent driver updates"
+    ],
+    "fixes": [
+      "Identify and update the problematic driver",
+      "Roll back recent driver updates",
+      "Run Driver Verifier to pinpoint issues",
+      "Check Windows Update for driver updates",
+      "Perform clean boot to identify conflicts",
+      "Disable or update security software",
+      "Run sfc /scannow to check system files",
+      "Check Event Viewer for driver-specific errors",
+      "Reinstall problematic drivers",
+      "Perform System Restore to before issues began"
+    ],
+    "severity": "moderate",
+    "frequency": "moderate"
+  },
+  "0X000000F4": {
+    "name": "CRITICAL_OBJECT_TERMINATION",
+    "description": "A critical system process or thread terminated unexpectedly, causing system failure.",
+    "category": "system",
+    "causes": [
+      "Faulty hardware (especially RAM or storage)",
+      "Corrupt system files",
+      "Driver conflicts",
+      "Malware infection",
+      "Power interruptions",
+      "Critical service failure",
+      "Disk write errors"
+    ],
+    "fixes": [
+      "Run chkdsk /f /r to check disk integrity",
+      "Run sfc /scannow to repair system files",
+      "Run Windows Memory Diagnostic",
+      "Check for malware with updated antivirus",
+      "Check Event Viewer for specific process failures",
+      "Update all device drivers",
+      "Check disk health with manufacturer tools",
+      "Perform System Restore",
+      "Test with clean boot configuration",
+      "Consider Windows repair installation"
+    ],
+    "severity": "high",
+    "frequency": "moderate"
+  },
+  "0X00000044": {
+    "name": "MULTIPLE_IRP_COMPLETE_REQUESTS",
+    "description": "A driver attempted to complete an IRP (I/O Request Packet) more than once, indicating a driver programming error.",
+    "category": "driver",
+    "causes": [
+      "Buggy device drivers",
+      "Driver conflicts",
+      "Driver installation issues",
+      "Storage controller driver problems",
+      "Network driver issues",
+      "Filter driver problems",
+      "Recent driver updates"
+    ],
+    "fixes": [
+      "Identify and update the problematic driver",
+      "Roll back recent driver updates",
+      "Run Driver Verifier to identify issues",
+      "Check Event Viewer for driver-specific errors",
+      "Update storage controller drivers",
+      "Disable or update filter drivers",
+      "Perform clean boot to identify conflicts",
+      "Run sfc /scannow to check system files",
+      "Reinstall problematic drivers",
+      "Check manufacturer websites for driver updates"
+    ],
+    "severity": "moderate",
+    "frequency": "moderate"
+  },
+  "0X000000BE": {
+    "name": "ATTEMPTED_WRITE_TO_READONLY_MEMORY",
+    "description": "A driver attempted to write to read-only memory, indicating a serious driver programming error.",
+    "category": "driver",
+    "causes": [
+      "Buggy device drivers",
+      "Driver memory management errors",
+      "Driver attempting to modify system structures",
+      "Driver compatibility issues",
+      "Security software conflicts",
+      "Recent driver installations",
+      "System file corruption"
+    ],
+    "fixes": [
+      "Identify and update the problematic driver",
+      "Run Driver Verifier to pinpoint issues",
+      "Roll back recent driver updates",
+      "Check Event Viewer for driver-specific errors",
+      "Disable or update security software",
+      "Run sfc /scannow to check system files",
+      "Perform clean boot to identify conflicts",
+      "Update all device drivers",
+      "Reinstall problematic drivers",
+      "Check Windows Update for system updates"
+    ],
+    "severity": "high",
+    "frequency": "moderate"
+  },
+  "0X000000C5": {
+    "name": "DRIVER_CORRUPTED_EXPOOL",
+    "description": "A driver corrupted the system's paged or nonpaged memory pool, indicating serious memory management issues.",
+    "category": "memory",
+    "causes": [
+      "Faulty device drivers",
+      "Memory corruption",
+      "Driver memory leaks",
+      "Hardware incompatibility",
+      "Faulty RAM",
+      "Driver conflicts",
+      "System file corruption"
+    ],
+    "fixes": [
+      "Run Windows Memory Diagnostic",
+      "Update all device drivers",
+      "Run Driver Verifier to identify problematic drivers",
+      "Check Event Viewer for driver-specific errors",
+      "Run sfc /scannow to check system files",
+      "Test with clean boot configuration",
+      "Reseat or replace RAM modules",
+      "Update BIOS/UEFI firmware",
+      "Perform System Restore",
+      "Check for Windows updates"
+    ],
+    "severity": "high",
+    "frequency": "moderate"
+  },
+  "0X000000ED": {
+    "name": "UNMOUNTABLE_BOOT_VOLUME",
+    "description": "The system cannot access the boot volume, typically due to disk or file system errors.",
+    "category": "disk",
+    "causes": [
+      "Disk corruption or bad sectors",
+      "Failing hard drive",
+      "Incompatible disk controller drivers",
+      "File system corruption",
+      "Improper system shutdown",
+      "Virus infection",
+      "Disk cable or connection issues"
+    ],
+    "fixes": [
+      "Run chkdsk /f /r from recovery console",
+      "Check disk cables and connections",
+      "Update disk controller drivers",
+      "Test with different SATA/IDE port",
+      "Run manufacturer disk diagnostics",
+      "Attempt system repair from installation media",
+      "Check BIOS disk settings (AHCI/IDE mode)",
+      "Backup data and reformat if necessary",
+      "Replace failing hard drive",
+      "Check for malware with offline scanner"
+    ],
+    "severity": "critical",
+    "frequency": "moderate"
+  },
+  "0X0000007B": {
+    "name": "INACCESSIBLE_BOOT_DEVICE",
+    "description": "The system cannot access the boot device during startup, preventing the OS from loading.",
+    "category": "disk",
+    "causes": [
+      "Boot device failure",
+      "Corrupt boot configuration",
+      "Disk controller driver issues",
+      "File system corruption",
+      "Virus infection affecting boot sector",
+      "BIOS disk configuration changes",
+      "Storage hardware failure"
+    ],
+    "fixes": [
+      "Check BIOS boot order settings",
+      "Verify disk connections and cables",
+      "Run Startup Repair from installation media",
+      "Rebuild BCD (Boot Configuration Data)",
+      "Update disk controller drivers",
+      "Check for disk errors with chkdsk",
+      "Restore master boot record (MBR)",
+      "Test with different storage controller mode (AHCI/IDE/RAID)",
+      "Perform system restore",
+      "Replace failing boot device if necessary"
+    ],
+    "severity": "critical",
+    "frequency": "moderate"
+  },
+  "0X0000007F": {
+    "name": "A",
+    "description": "- **What this error means in simple terms:** The error code 0X0000007F, also known as a \"STOP error\" or \"Blue Screen of Death (BSOD),\" indicates a critical system issue that the Windows operating system has encountered.",
+    "category": "memory",
+    "causes": [
+      "**How serious it is:** This error is serious as it can cause your system to crash, leading to data loss or system instability if not addressed promptly."
+    ],
+    "fixes": [
+      "Sometimes, a simple restart can resolve temporary system glitches.",
+      "Turn off your computer, wait a few seconds, then turn it back on.",
+      "Ensure that all hardware components are properly connected.",
+      "Check for any signs of physical damage on hardware components.",
+      "Consider running hardware diagnostics to identify faulty hardware.",
+      "Update drivers for your hardware components, especially the ones related to the error.",
+      "Visit the manufacturer's website to download and install the latest drivers.",
+      "Perform a full system scan using reliable antivirus software to rule out malware as a cause of the error.",
+      "Remove any detected threats and ensure your system is clean.",
+      "Run Windows Memory Diagnostic tool to check for memory issues."
+    ],
+    "severity": "critical",
+    "frequency": "unknown",
+    "ai_generated": true,
+    "ai_generated_date": "2025-08-28T20:04:43.525724",
+    "source": "ai_analysis"
+  },
+  "0X0000008E": {
+    "name": "UNKNOWN_ERROR",
+    "description": "- **What this error means in simple terms:** The error code 0X0000008E, often referred to as a \"STOP 0x8E\" or \"KERNEL_MODE_EXCEPTION_NOT_HANDLED,\" indicates that a kernel mode program generated an exception that the error handler did not catch.",
+    "category": "memory",
+    "causes": [
+      "**How serious it is:** This error can be serious as it may lead to system instability, crashes, and data loss if not addressed promptly."
+    ],
+    "fixes": [
+      "**Step 1:** Ensure all hardware components are securely connected.",
+      "**Step 2:** Run hardware diagnostics to check for faulty RAM, hard drive, or other hardware issues.",
+      "**Step 1:** Update drivers for your hardware components (graphics card, network adapter, etc.).",
+      "**Step 2:** If updating doesn't work, try uninstalling and reinstalling the drivers.",
+      "**Step 1:** Run a full system scan with a reputable antivirus program to check for malware.",
+      "**Step 2:** Remove any detected threats and restart your computer.",
+      "**Step 1:** Perform a System Restore to a point before the error occurred.",
+      "**Step 2:** If System Restore doesn't work, consider repairing Windows using installation media.",
+      "**Step 1:** Uninstall recently installed software or drivers that might be causing conflicts.",
+      "**Step 2:** Reboot your system and check if the error persists."
+    ],
+    "severity": "critical",
+    "frequency": "unknown",
+    "ai_generated": true,
+    "ai_generated_date": "2025-08-28T20:05:47.848626",
+    "source": "ai_analysis"
+  },
+  "0X00020005": {
+    "name": "UNKNOWN_ERROR",
+    "description": "- **What this error means:** Error code 0X00020005 indicates that no database entry was found. This could be related to a software application trying to access a database record but failing to find it.",
+    "category": "system",
+    "causes": [
+      "**How serious it is:** The seriousness of this error depends on the application affected. It may lead to data loss, functionality issues, or application crashes, so it's important to address it promptly."
+    ],
+    "fixes": [
+      "Verify that the database server is running.",
+      "Ensure the application has the correct connection settings.",
+      "Test the database connection with a different query.",
+      "If the database is corrupt, use database repair tools to fix it.",
+      "Consider restoring from a backup if available.",
+      "Check for software updates that may have a fix for this issue.",
+      "Apply any patches or updates provided by the software vendor.",
+      "Uninstall the application causing the error.",
+      "Reinstall it from a trusted source to ensure a clean installation.",
+      "**Check Database Connectivity:**"
+    ],
+    "severity": "critical",
+    "frequency": "unknown",
+    "ai_generated": true,
+    "ai_generated_date": "2025-09-02T14:28:08.344496",
+    "source": "ai_analysis"
+  },
+  "NTFS_FILE_SYSTEM": {
+    "name": "UNKNOWN_ERROR",
+    "description": "- **What this error means:** The NTFS_FILE_SYSTEM error indicates an issue with the NTFS (New Technology File System) file system on your computer. It typically means that there is a problem with how your computer is reading or writing data to your hard drive.",
+    "category": "memory",
+    "causes": [
+      "**How serious it is:** The NTFS_FILE_SYSTEM error can be serious as it can lead to data loss or system instability if not addressed promptly."
+    ],
+    "fixes": [
+      "Sometimes, a simple restart can resolve temporary issues causing the error.",
+      "Run a disk check to scan and repair disk errors:",
+      "Press `Win + X`, then select \"Windows PowerShell (Admin).\"",
+      "Type `chkdsk /f /r C:` (replace C: with the drive letter causing the error).",
+      "Restart your PC and let the check complete.",
+      "Outdated or incompatible drivers can trigger this error:",
+      "Right-click Start, select \"Device Manager.\"",
+      "Look for any devices with a yellow exclamation mark.",
+      "Right-click and select \"Update driver.\"",
+      "Use the built-in tool to repair corrupted system files:"
+    ],
+    "severity": "critical",
+    "frequency": "unknown",
+    "ai_generated": true,
+    "ai_generated_date": "2025-09-02T14:33:12.557341",
+    "source": "ai_analysis"
+  }
+}

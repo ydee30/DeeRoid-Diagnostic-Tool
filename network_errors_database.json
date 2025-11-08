@@ -1,0 +1,50 @@
+{
+  "DNS_PROBE_FINISHED_NO_INTERNET": {
+    "name": "No Internet Connection (DNS Probe)",
+    "description": "The system cannot access the internet, often due to DNS resolution failure or network configuration errors.",
+    "causes": [
+      "DNS server unreachable",
+      "Router/modem issues",
+      "ISP outage",
+      "Corrupted TCP/IP stack"
+    ],
+    "fixes": [
+      "Restart router and modem",
+      "Change DNS server to Google DNS (8.8.8.8)",
+      "Run network troubleshooter",
+      "Reset TCP/IP stack using netsh"
+    ]
+  },
+  "ERR_NETWORK_CHANGED": {
+    "name": "Network Configuration Changed",
+    "description": "The network configuration changed during operation, possibly breaking active connections.",
+    "causes": [
+      "Wi-Fi switching to a different network",
+      "IP address reassigned mid-connection",
+      "VPN or proxy interference",
+      "Third-party firewall or antivirus software"
+    ],
+    "fixes": [
+      "Reconnect to your preferred network",
+      "Restart your system",
+      "Temporarily disable VPN or proxy",
+      "Check firewall settings"
+    ]
+  },
+  "DEFAULT_GATEWAY_NOT_AVAILABLE": {
+    "name": "Default Gateway Not Available",
+    "description": "The network adapter cannot communicate with the gateway, blocking internet access.",
+    "causes": [
+      "Corrupt network adapter driver",
+      "Faulty router",
+      "Power-saving settings disabling adapter",
+      "IP conflict in the network"
+    ],
+    "fixes": [
+      "Update or reinstall the network adapter driver",
+      "Restart router and PC",
+      "Disable power-saving mode on the adapter",
+      "Manually assign a static IP"
+    ]
+  }
+}

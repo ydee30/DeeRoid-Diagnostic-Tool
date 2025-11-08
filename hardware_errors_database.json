@@ -1,0 +1,50 @@
+{
+  "CPU_OVER_TEMPERATURE": {
+    "name": "CPU Overheating",
+    "description": "The CPU is operating beyond safe thermal limits, risking shutdown or damage.",
+    "causes": [
+      "Dust buildup in cooling fan",
+      "Improper thermal paste application",
+      "Overclocking without adequate cooling",
+      "Blocked ventilation"
+    ],
+    "fixes": [
+      "Clean the CPU fan and heatsink",
+      "Reapply thermal paste",
+      "Check airflow and reposition case fans",
+      "Underclock or reset BIOS settings"
+    ]
+  },
+  "DISK_READ_WRITE_FAILURE": {
+    "name": "Disk Read/Write Failure",
+    "description": "The system encountered a failure while reading or writing to the disk, which could signal drive corruption or hardware failure.",
+    "causes": [
+      "Bad sectors on the disk",
+      "Failing hard drive or SSD",
+      "Loose SATA cables",
+      "Power loss during operation"
+    ],
+    "fixes": [
+      "Run CHKDSK to scan and fix disk errors",
+      "Use CrystalDiskInfo or SMART tools to check disk health",
+      "Ensure cables are securely connected",
+      "Backup data and replace the drive if necessary"
+    ]
+  },
+  "GPU_DRIVER_TIMEOUT": {
+    "name": "Graphics Driver Timeout",
+    "description": "The GPU stopped responding and the driver failed to recover in time.",
+    "causes": [
+      "Outdated or corrupt GPU driver",
+      "High GPU load (e.g., gaming, rendering)",
+      "Overheating graphics card",
+      "Insufficient power supply"
+    ],
+    "fixes": [
+      "Update/reinstall graphics driver",
+      "Clean GPU fan and ensure proper airflow",
+      "Reduce graphical load or resolution",
+      "Check for GPU firmware/BIOS updates"
+    ]
+  }
+}
